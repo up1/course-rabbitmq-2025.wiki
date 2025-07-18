@@ -14,3 +14,6 @@
 
 ## Reference websites
 * https://www.cloudamqp.com/blog/how-to-optimize-the-rabbitmq-prefetch-count.html
+* https://www.rabbitmq.com/blog/2021/09/13/rabbitmq-streams-offset-tracking
+* https://www.rabbitmq.com/blog/2011/01/20/rabbitmq-backing-stores-databases-and-disks
+* https://www.rabbitmq.com/docs/stream#consumer-credit-flow
